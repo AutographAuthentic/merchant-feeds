@@ -3,13 +3,17 @@ apply the generic rule. Check these read correctly; add anything that
 should stay upper case to ACRONYMS, or a misspelled name to NAMES.
 
 334	HAND	Hand
-135	OR	Or
+134	OR	Or
+30	CERTIFIED	Certified
 19	INCHES	Inches
 16	RARE	Rare
-15	CERTIFIED	Certified
 12	WEARABLE	Wearable
+12	SEALED	Sealed
+12	SLAB	Slab
+11	AUTO	Auto
 10	GREATS	Greats
 10	COLLECTOR’S	Collector’s
+10	GRADE	Grade
 9	SCI-FI	Sci-Fi
 7	LEGENDARY	Legendary
 7	FANS	Fans
@@ -36,7 +40,6 @@ should stay upper case to ACRONYMS, or a misspelled name to NAMES.
 3	AUTHENTICATED	Authenticated
 3	LAKE'	Lake'
 3	ICON	Icon
-3	GRADED	Graded
 3	STARRY	Starry
 3	MOUNTAIN	Mountain
 3	FLOATING	Floating
@@ -96,6 +99,7 @@ should stay upper case to ACRONYMS, or a misspelled name to NAMES.
 2	WATERFRONT	Waterfront
 2	GALLERY	Gallery
 2	AWAY	Away
+2	NEAR	Near
 1	USSR	Ussr
 1	NATIONAL	National
 1	PHILATELIC	Philatelic
@@ -112,7 +116,6 @@ should stay upper case to ACRONYMS, or a misspelled name to NAMES.
 1	THEATRICAL	Theatrical
 1	LIVE	Live
 1	PARIS	Paris
-1	SCORE	Score
 1	EASTERN	Eastern
 1	SEMIS	Semis
 1	LAUNCH'	Launch'
@@ -189,10 +192,8 @@ should stay upper case to ACRONYMS, or a misspelled name to NAMES.
 1	HARDCOVER	Hardcover
 1	DETRIOT	Detriot
 1	ERA	Era
-1	NEXT	Next
 1	CENTURY	Century
 1	THICK	Thick
-1	AUTO	Auto
 1	SPLIT	Split
 1	PTS	Pts
 1	BLOCKING	Blocking
@@ -210,7 +211,6 @@ should stay upper case to ACRONYMS, or a misspelled name to NAMES.
 1	STEALING	Stealing
 1	SECONDS	Seconds
 1	BATTLE	Battle
-1	HOUSTON	Houston
 1	AEROS	Aeros
 1	RIVALS	Rivals
 1	FLOWING	Flowing
@@ -259,3 +259,9 @@ should stay upper case to ACRONYMS, or a misspelled name to NAMES.
 1	EMANATE	Emanate
 1	ENCASED	Encased
 1	FANSECURE	Fansecure
+1	BATTLEFIELD	Battlefield
+1	GARMAN	Garman
+1	COOPER	Cooper
+1	GOLTZ	Goltz
+1	MINT-MINT	Mint-Mint
+1	CHOICE	Choice
