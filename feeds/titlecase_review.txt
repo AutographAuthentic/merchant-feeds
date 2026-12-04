@@ -7,7 +7,6 @@ should stay upper case to ACRONYMS, or a misspelled name to NAMES.
 30	CERTIFIED	Certified
 19	INCHES	Inches
 16	RARE	Rare
-14	AUTO	Auto
 13	GRADE	Grade
 12	WEARABLE	Wearable
 10	GREATS	Greats
