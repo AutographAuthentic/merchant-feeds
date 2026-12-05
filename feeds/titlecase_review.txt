@@ -3,7 +3,7 @@ apply the generic rule. Check these read correctly; add anything that
 should stay upper case to ACRONYMS, or a misspelled name to NAMES.
 
 334	HAND	Hand
-130	OR	Or
+129	OR	Or
 30	CERTIFIED	Certified
 19	INCHES	Inches
 16	RARE	Rare
