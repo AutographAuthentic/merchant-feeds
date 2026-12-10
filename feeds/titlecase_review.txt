@@ -3,7 +3,7 @@ apply the generic rule. Check these read correctly; add anything that
 should stay upper case to ACRONYMS, or a misspelled name to NAMES.
 
 334	HAND	Hand
-129	OR	Or
+128	OR	Or
 30	CERTIFIED	Certified
 19	INCHES	Inches
 16	RARE	Rare
@@ -98,6 +98,7 @@ should stay upper case to ACRONYMS, or a misspelled name to NAMES.
 2	WATERFRONT	Waterfront
 2	GALLERY	Gallery
 2	AWAY	Away
+2	UNIVERSAL	Universal
 1	USSR	Ussr
 1	NATIONAL	National
 1	PHILATELIC	Philatelic
@@ -263,3 +264,11 @@ should stay upper case to ACRONYMS, or a misspelled name to NAMES.
 1	GOLTZ	Goltz
 1	NM-MT	NM-Mt
 1	NEAR	Near
+1	PAGES	Pages
+1	NOVEMBER	November
+1	WILL-O'-THE-WISP	Will-O'-The-Wisp
+1	ROMITA	Romita
+1	AUGUST	August
+1	GHOST	Ghost
+1	SUPER-APES	Super-Apes
+1	FRENZ	Frenz
