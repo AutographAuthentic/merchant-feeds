@@ -38,6 +38,7 @@ should stay upper case to ACRONYMS, or a misspelled name to NAMES.
 3	AUTHENTICATED	Authenticated
 3	LAKE'	Lake'
 3	ICON	Icon
+3	SCENE	Scene
 3	CERTIFICATE	Certificate
 3	AUTHENTICITY	Authenticity
 3	STARRY	Starry
@@ -68,7 +69,6 @@ should stay upper case to ACRONYMS, or a misspelled name to NAMES.
 2	AVAILABLE	Available
 2	LUKE	Luke
 2	SKYWALKER	Skywalker
-2	SCENE	Scene
 2	CULT	Cult
 2	MOTION	Motion
 2	PICTURE	Picture
@@ -272,3 +272,7 @@ should stay upper case to ACRONYMS, or a misspelled name to NAMES.
 1	GHOST	Ghost
 1	SUPER-APES	Super-Apes
 1	FRENZ	Frenz
+1	HOF-	HOF-
+1	JUDGMENT	Judgment
+1	STEEL	Steel
+1	MILL	Mill
