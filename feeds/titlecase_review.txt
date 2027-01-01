@@ -11,9 +11,9 @@ should stay upper case to ACRONYMS, or a misspelled name to NAMES.
 12	WEARABLE	Wearable
 10	GREATS	Greats
 10	COLLECTOR’S	Collector’s
+10	SCI-FI	Sci-Fi
 10	SEALED	Sealed
 10	SLAB	Slab
-9	SCI-FI	Sci-Fi
 7	LEGENDARY	Legendary
 7	FANS	Fans
 7	ARTWORK	Artwork
